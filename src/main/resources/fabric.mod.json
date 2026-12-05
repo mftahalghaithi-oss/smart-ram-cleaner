@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "smart-ram-cleaner",
+  "version": "${version}",
+  "name": "Smart RAM Cleaner (Poco F6 Pro)",
+  "description": "Clears unused memory spikes smoothly and reduces idle CPU load.",
+  "authors": ["Gemini & User"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.poco.optimizer.SmartRamCleanerClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
