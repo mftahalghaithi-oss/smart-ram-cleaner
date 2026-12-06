@@ -10,7 +10,9 @@ jobs:
           java-version: '25'
           distribution: 'temurin'
       - name: Setup Gradle
-        uses: gradle/actions/setup-gradle@v3
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.13'
       - name: Build Mod JAR
         run: gradle build
       - name: Upload Mod Artifact
@@ -18,4 +20,3 @@ jobs:
         with:
           name: SmartRamCleaner-26.3
           path: build/libs/*.jar
-          
